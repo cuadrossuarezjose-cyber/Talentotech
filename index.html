@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talento Tech | Estudios en Inteligencia Artificial</title>
+    <meta name="description"
+        content="Descubre los bootcamps de Inteligencia Artificial de Talento Tech. Formación gratuita y de alta calidad para el futuro digital.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Grotesk:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <!-- Placeholder for icons, I might use SVG icons instead to avoid external deps issues if this fails, but let's try or use SVGs directly -->
+</head>
+
+<body>
+    <div class="background-glow"></div>
+
+    <nav class="navbar">
+        <div class="logo">Talento<span class="highlight">Tech</span></div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#programa">Programa</a></li>
+            <li><a href="#requisitos">Requisitos</a></li>
+            <li><a href="#contacto" class="btn-nav">Inscríbete</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <header id="inicio" class="hero">
+        <div class="hero-content">
+            <span class="badge">Formación Gratuita y Certificada</span>
+            <h1>Domina la <br><span class="text-gradient">Inteligencia Artificial</span></h1>
+            <p>Prepárate para el futuro con los Bootcamps de Talento Tech. Aprende Machine Learning, NLP y Visión
+                Artificial con expertos de la industria.</p>
+            <div class="hero-buttons">
+                <a href="#programa" class="btn btn-primary">Ver Programa</a>
+                <a href="#requisitos" class="btn btn-secondary">Conocer Requisitos</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="glowing-orb"></div>
+            <div class="code-card glass">
+                <div class="code-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+                <pre><code>
+import tensorflow as tf
+from talento_tech import AI_Bootcamp
+
+model = AI_Bootcamp.create_model()
+model.train(epochs=100)
+
+print("Futuro desbloqueado 🚀")
+                </code></pre>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">¿Qué es <span class="highlight">Talento Tech</span>?</h2>
+            <p class="section-subtitle">Una iniciativa para potenciar el talento digital en Latinoamérica.</p>
+
+            <div class="features-grid">
+                <div class="feature-card glass">
+                    <div class="icon">🚀</div>
+                    <h3>Bootcamps Intensivos</h3>
+                    <p>Formación práctica y acelerada diseñada para la inserción laboral rápida en el sector
+                        tecnológico.</p>
+                </div>
+                <div class="feature-card glass">
+                    <div class="icon">📜</div>
+                    <h3>Certificación Oficial</h3>
+                    <p>Obtén un certificado reconocido por el Ministerio TIC y líderes de la industria al finalizar tu
+                        formación.</p>
+                </div>
+                <div class="feature-card glass">
+                    <div class="icon">🤝</div>
+                    <h3>Networking</h3>
+                    <p>Conecta con expertos, mentores y una comunidad apasionada por la tecnología y la innovación.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="programa" class="section alt-bg">
+        <div class="container">
+            <h2 class="section-title">Plan de Estudios <span class="text-gradient">IA</span></h2>
+            <div class="curriculum-container">
+                <div class="curriculum-item">
+                    <div class="curriculum-number">01</div>
+                    <div class="curriculum-content">
+                        <h3>Fundamentos de IA</h3>
+                        <p>Introducción a la inteligencia artificial, historia, y conceptos básicos de Python y
+                            matemáticas para IA.</p>
+                    </div>
+                </div>
+                <div class="curriculum-item">
+                    <div class="curriculum-number">02</div>
+                    <div class="curriculum-content">
+                        <h3>Machine Learning</h3>
+                        <p>Aprendizaje supervisado y no supervisado, regresión, clasificación y evaluación de modelos.
+                        </p>
+                    </div>
+                </div>
+                <div class="curriculum-item">
+                    <div class="curriculum-number">03</div>
+                    <div class="curriculum-content">
+                        <h3>Deep Learning & NLP</h3>
+                        <p>Redes neuronales, procesamiento del lenguaje natural, Transformers y Hugging Face.</p>
+                    </div>
+                </div>
+                <div class="curriculum-item">
+                    <div class="curriculum-number">04</div>
+                    <div class="curriculum-content">
+                        <h3>Visión Artificial & Cloud</h3>
+                        <p>Procesamiento de imágenes, despliegue de modelos en la nube (Azure/AWS) y ética en la IA.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="requisitos" class="section">
+        <div class="container">
+            <div class="requirements-wrapper glass">
+                <div class="req-text">
+                    <h2>Requisitos para Participar</h2>
+                    <ul class="req-list">
+                        <li><span>✅</span> Ser mayor de 18 años.</li>
+                        <li><span>✅</span> Nacionalidad colombiana (o residente según convocatoria).</li>
+                        <li><span>✅</span> Disponibilidad de al menos 14 horas semanales.</li>
+                        <li><span>✅</span> Correo electrónico personal activo.</li>
+                        <li><span>✅</span> Computador y conexión a internet estable.</li>
+                    </ul>
+                </div>
+                <div class="req-visual">
+                    <!-- CSS Graphic -->
+                    <div class="circle-graphic">
+                        <div class="cg-inner"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3>Talento<span class="highlight">Tech</span></h3>
+                <p>Transformando el futuro digital.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Enlaces Rápidos</h4>
+                <a href="#inicio">Inicio</a>
+                <a href="#programa">Programa</a>
+                <a href="https://www.talentotech.gov.co" target="_blank">Sitio Oficial</a>
+            </div>
+            <div class="footer-social">
+                <h4>Síguenos</h4>
+                <div class="social-icons">
+                    <a href="#">FB</a>
+                    <a href="#">TW</a>
+                    <a href="#">IG</a>
+                    <a href="#">LI</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Talento Tech Info. Página informativa no oficial creada con fines demostrativos.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        (function () { if (!window.chatbase || window.chatbase("getState") !== "initialized") { window.chatbase = (...arguments) => { if (!window.chatbase.q) { window.chatbase.q = [] } window.chatbase.q.push(arguments) }; window.chatbase = new Proxy(window.chatbase, { get(target, prop) { if (prop === "q") { return target.q } return (...args) => target(prop, ...args) } }) } const onLoad = function () { const script = document.createElement("script"); script.src = "https://www.chatbase.co/embed.min.js"; script.id = "RlEIJ0vzwq6D8oXiIWESi"; script.domain = "www.chatbase.co"; document.body.appendChild(script) }; if (document.readyState === "complete") { onLoad() } else { window.addEventListener("load", onLoad) } })();
+    </script>
+</body>
+
+</html>
